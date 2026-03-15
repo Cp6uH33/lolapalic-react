@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="sr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preload" as="image" href="/hero.webp" fetchpriority="high" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <link rel="icon" type="image/png" href="/favicon.webp" />
+  <title>Lola Palić Apartmani | Smeštaj na Paliću</title>
+
+  <meta name="description" content="Rezervišite vaš savršen odmor na Paliću. Moderni i udobni apartmani Lola Palić blizu jezera, sa besplatnim parkingom i Wi-Fi internetom. Odlično za parove i porodice." />
+  <meta name="keywords" content="lola palić apartmani, smeštaj palić, apartmani palić, jezero palić smeštaj, prenoćište palić, subotica apartmani, palić odmor" />
+  <meta name="author" content="Lola Palić Apartmani" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lola Palić Apartmani | Smeštaj na Paliću" />
+  <meta property="og:description" content="Rezervišite vaš savršen odmor na Paliću. Moderni apartmani blizu jezera." />
+  <meta property="og:image" content="/hero.webp" />
+  <meta property="og:url" content="https://lolapalicapartmani.netlify.app/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Lola Palić Apartmani",
+    "description": "Moderni i udobni apartmani blizu jezera Palić, sa besplatnim parkingom i Wi-Fi internetom. Odlično za parove i porodice.",
+    "image": ["https://lolapalicapartmani.netlify.app/hero.webp"],
+    "url": "https://lolapalicapartmani.netlify.app/",
+    "telephone": "+381649770023",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kanjiški put 17b",
+      "addressLocality": "Palić",
+      "postalCode": "24413",
+      "addressCountry": "RS"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 46.099253,
+      "longitude": 19.762221
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Besplatan Wi-Fi", "value": "True" },
+      { "@type": "LocationFeatureSpecification", "name": "Privatan Parking", "value": "True" },
+      { "@type": "LocationFeatureSpecification", "name": "Klima Uređaj", "value": "True" }
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Gde se nalaze Lola Palić apartmani?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apartmani se nalaze na Kanjiški put 17b, Palić, na samo nekoliko minuta hoda od jezera Palić."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Da li Lola Palić apartmani imaju parking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da, svaki apartman ima besplatan i obezbeđen parking u dvorištu."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kako da rezervišem Lola Palić apartman?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rezervaciju možete izvršiti putem kontakt forme na sajtu ili direktnim pozivom na +381649770023."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript"
+    src="https://cdn-cookieyes.com/client_data/dcf0fee670657aff7242203ec5f7c6d0/script.js"
+    defer></script>
+  <!-- End cookieyes banner -->
+
+</head>
+
+<body>
+  <form name="rezervacija" netlify netlify-honeypot="bot-field" hidden>
+    <input type="text" name="ime" />
+    <input type="text" name="prezime" />
+    <input type="email" name="email" />
+    <input type="text" name="telefon" />
+    <textarea name="poruka"></textarea>
+  </form>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
