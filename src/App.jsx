@@ -13,8 +13,8 @@ const translations = {
   sr: {
     nav_apartments: "Apartmani",
     nav_contact: "Kontakt",
-    hero_title: "Jezero Palić",
-    hero_subtitle: "Vaš mir, vaš smeštaj",
+    hero_title: "Odmor",
+    hero_subtitle: "Tik uz jezero",
     btn_book: "Rezervišite odmah",
     acc_title: "Apartmani",
     acc_desc: "Naši apartmani se nalaze na dva minuta hoda od jezera Palić.",
@@ -48,8 +48,8 @@ const translations = {
   en: {
     nav_apartments: "Apartments",
     nav_contact: "Contact",
-    hero_title: "Lake Palić",
-    hero_subtitle: "Your peace, your stay",
+    hero_title: "Vacation",
+    hero_subtitle: "Right by the lake",
     btn_book: "Book Now",
     acc_title: "Our Apartments",
     acc_desc: "Find the perfect accommodation for your needs.",
@@ -83,8 +83,8 @@ const translations = {
   hu: {
     nav_apartments: "Apartmanok",
     nav_contact: "Kapcsolat",
-    hero_title: "Palicsi-tó",
-    hero_subtitle: "Az ön békéje, az ön szállása",
+    hero_title: "Nyaralás",
+    hero_subtitle: "Közvetlenül a tóparton",
     btn_book: "Foglaljon most",
     acc_title: "Apartmanjaink",
     acc_desc: "Találja meg a tökéletes szállást igényeinek megfelelően.",
@@ -131,44 +131,44 @@ const Navbar = ({ lang, setLang }) => {
   }, []);
 
   return (
-    <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-slate-900/95 backdrop-blur-md shadow-lg py-4' : 'bg-transparent py-6'}`}>
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-        <div className="flex items-center gap-4 sm:gap-8 group">
-          <img src="/logo.webp" alt="Lola Palić Apartmani Logo" width={80} height={80} className="h-14 sm:h-16 md:h-20 w-auto group-hover:scale-105 transition-transform duration-300" />
-          <img src="/logo2.webp" alt="Lola Palić Apartmani Partner Logo" width={80} height={80} className="h-14 sm:h-16 md:h-20 w-auto group-hover:scale-105 transition-transform duration-300" />
-        </div>
-        <div className="flex items-center gap-4 sm:gap-6">
-          <a href="#smestaj" className="text-slate-200 hover:text-white font-medium text-sm transition hidden md:block">{t.nav_apartments}</a>
-          <a href="#rezervacija" className="bg-blue-600 hover:bg-blue-500 text-white px-5 sm:px-6 py-2 sm:py-2.5 rounded-full font-bold text-sm transition-all shadow-md hidden sm:block">
-            {t.nav_contact}
-          </a>
-          <div className="hidden sm:block w-px h-6 bg-white/20"></div>
-          <div className="flex items-center gap-2 bg-slate-800/50 backdrop-blur-sm rounded-full p-1 border border-white/10 shadow-inner">
-            <button
-              onClick={() => setLang('sr')}
-              aria-label="Srpski jezik"
-              className={`w-8 h-8 rounded-full overflow-hidden flex items-center justify-center transition-all duration-300 ${lang === 'sr' ? 'ring-2 ring-blue-500 ring-offset-2 ring-offset-slate-900 scale-110' : 'opacity-60 hover:opacity-100 hover:scale-105'}`}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" className="w-full h-full object-cover"><rect width="3" height="2" fill="#c6363c" /><rect width="3" height="1.333" y="0.667" fill="#0c4076" /><rect width="3" height="0.667" y="1.333" fill="#fff" /></svg>
-            </button>
-            <button
-              onClick={() => setLang('en')}
-              aria-label="English language"
-              className={`w-8 h-8 rounded-full overflow-hidden flex items-center justify-center transition-all duration-300 ${lang === 'en' ? 'ring-2 ring-blue-500 ring-offset-2 ring-offset-slate-900 scale-110' : 'opacity-60 hover:opacity-100 hover:scale-105'}`}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" className="w-full h-full object-cover"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z" /></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" /></clipPath><g clipPath="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169" /><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" strokeWidth="6" /><path d="M0,0 L60,30 M60,0 L0,30" clipPath="url(#t)" stroke="#C8102E" strokeWidth="4" /><path d="M30,0 v30 M0,15 h60" stroke="#fff" strokeWidth="10" /><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" strokeWidth="6" /></g></svg>
-            </button>
-            <button
-              onClick={() => setLang('hu')}
-              aria-label="Magyar nyelv"
-              className={`w-8 h-8 rounded-full overflow-hidden flex items-center justify-center transition-all duration-300 ${lang === 'hu' ? 'ring-2 ring-blue-500 ring-offset-2 ring-offset-slate-900 scale-110' : 'opacity-60 hover:opacity-100 hover:scale-105'}`}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" className="w-full h-full object-cover"><rect width="3" height="2" fill="#436F4D" /><rect width="3" height="1.333" fill="#FFF" /><rect width="3" height="0.667" fill="#CD2A3E" /></svg>
-            </button>
-          </div>
-        </div>
+    <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-[#8E354A]/65 backdrop-blur-md shadow-lg py-4' : 'bg-transparent py-6'}`}>
+  <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+    <div className="flex items-center gap-4 sm:gap-8 group">
+      <img src="/lolalogo.webp" alt="Lola Palić Apartmani Partner Logo" width={80} height={80} className="h-14 sm:h-16 md:h-20 w-auto group-hover:scale-105 transition-transform duration-300" />
+    </div>
+    <div className="flex items-center gap-4 sm:gap-6">
+      <a href="#smestaj" className="text-[#F9EDDA] hover:text-white font-medium text-sm transition hidden md:block">{t.nav_apartments}</a>
+      <a href="#rezervacija" className="bg-[#8E354A] hover:bg-[#F9EDDA] hover:text-black text-[#F9EDDA] px-5 sm:px-6 py-2 sm:py-2.5 rounded-full font-bold text-sm transition-all shadow-md hidden sm:block">
+        {t.nav_contact}
+      </a>
+      <div className="hidden sm:block w-px h-6 bg-white/20"></div>
+      <div className="flex items-center gap-2 bg-slate-800/50 backdrop-blur-sm rounded-full p-1 border border-white/10 shadow-inner">
+        <button
+          onClick={() => setLang('sr')}
+          aria-label="Srpski jezik"
+          className={`w-8 h-8 rounded-full overflow-hidden flex items-center justify-center transition-all duration-300 ${lang === 'sr' ? 'ring-2 ring-[#8E354A] ring-offset-2 ring-offset-slate-900 scale-110' : 'opacity-60 hover:opacity-100 hover:scale-105'}`}
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" className="w-full h-full object-cover"><rect width="3" height="2" fill="#c6363c" /><rect width="3" height="1.333" y="0.667" fill="#0c4076" /><rect width="3" height="0.667" y="1.333" fill="#fff" /></svg>
+        </button>
+        <button
+          onClick={() => setLang('en')}
+          aria-label="English language"
+          className={`w-8 h-8 rounded-full overflow-hidden flex items-center justify-center transition-all duration-300 ${lang === 'en' ? 'ring-2 ring-[#8E354A] ring-offset-2 ring-offset-slate-900 scale-110' : 'opacity-60 hover:opacity-100 hover:scale-105'}`}
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" className="w-full h-full object-cover"><clipPath id="s"><path d="M0,0 v30 h60 v-30 z" /></clipPath><clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" /></clipPath><g clipPath="url(#s)"><path d="M0,0 v30 h60 v-30 z" fill="#012169" /><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" strokeWidth="6" /><path d="M0,0 L60,30 M60,0 L0,30" clipPath="url(#t)" stroke="#C8102E" strokeWidth="4" /><path d="M30,0 v30 M0,15 h60" stroke="#fff" strokeWidth="10" /><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" strokeWidth="6" /></g></svg>
+        </button>
+        <button
+          onClick={() => setLang('hu')}
+          aria-label="Magyar nyelv"
+          className={`w-8 h-8 rounded-full overflow-hidden flex items-center justify-center transition-all duration-300 ${lang === 'hu' ? 'ring-2 ring-[#8E354A] ring-offset-2 ring-offset-slate-900 scale-110' : 'opacity-60 hover:opacity-100 hover:scale-105'}`}
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" className="w-full h-full object-cover"><rect width="3" height="2" fill="#436F4D" /><rect width="3" height="1.333" fill="#FFF" /><rect width="3" height="0.667" fill="#CD2A3E" /></svg>
+        </button>
       </div>
-    </nav>
+    </div>
+  </div>
+</nav>
+
   );
 };
 
@@ -205,7 +205,6 @@ const Hero = ({ lang }) => {
   return (
     <header className="relative min-h-[95vh] flex flex-col items-center justify-center w-full overflow-hidden pb-8 pt-24 sm:pt-32">
 
-      {/* ✅ IZMENA: <img> umesto CSS background-image, fetchPriority="high" za brzi LCP */}
       <img
         src="/hero.webp"
         alt="Jezero Palić"
@@ -219,51 +218,53 @@ const Hero = ({ lang }) => {
 
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80"></div>
 
+      {/* Centralni sadržaj — naslov i dugme */}
       <div className="relative z-10 w-full max-w-5xl mx-auto px-6 text-center flex flex-col items-center justify-center h-full">
-        <h1 className="text-6xl sm:text-7xl md:text-8xl font-serif font-bold text-white mb-4 leading-tight drop-shadow-2xl">
+        <h1 className="text-6xl sm:text-7xl md:text-8xl font-serif font-bold text-[#F9EDDA] mb-4 leading-tight drop-shadow-2xl">
           {t.hero_title}
         </h1>
-        <p className="text-white uppercase tracking-[0.2em] sm:tracking-[0.3em] font-light text-base md:text-2xl mb-10 drop-shadow-lg animate-bounce-in">
+        <p className="text-[#F9EDDA] uppercase tracking-[0.2em] sm:tracking-[0.3em] font-light text-base md:text-2xl mb-10 drop-shadow-lg animate-bounce-in">
           {t.hero_subtitle}
         </p>
 
-        <div className="w-full max-w-sm md:max-w-md bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl shadow-2xl mb-10 mx-auto">
-          <Swiper modules={[Autoplay]} autoplay={{ delay: 5000, disableOnInteraction: false }} loop={true} allowTouchMove={false} className="w-full">
-            {testimonials.map((t_item, index) => (
-              <SwiperSlide key={index}>
-                <div className="flex flex-col items-center text-center gap-3">
-                  <div className="flex gap-1 justify-center">
-                    {[...Array(5)].map((_, i) => (
-                      <svg key={i} className="w-4 h-4 text-yellow-400 fill-yellow-400 drop-shadow-md" viewBox="0 0 20 20">
-                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                      </svg>
-                    ))}
-                  </div>
-                  <p className="text-white text-sm sm:text-base font-light italic leading-relaxed">
-                    "{t_item.text}"
-                  </p>
-                  <p className="text-white/70 text-xs font-medium uppercase tracking-wider">
-                    - {t_item.author}
-                  </p>
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        </div>
-
-        <a href="#rezervacija" className="group flex items-center bg-white/10 backdrop-blur-md hover:bg-white transition-all duration-300 rounded-full pl-6 pr-2 py-2 border border-white/30 hover:border-white shadow-xl">
-          <span className="font-medium text-white group-hover:text-slate-900 transition-colors duration-300 mr-4 text-sm sm:text-base">
+        <a href="#rezervacija" className="group flex items-center bg-[#F9EDDA]/10 backdrop-blur-md hover:bg-[#8E354A] transition-all duration-300 rounded-full pl-6 pr-2 py-2 border border-[#F9EDDA]/30 hover:border-[#8E354A] shadow-xl">
+          <span className="font-medium text-[#F9EDDA] group-hover:text-[#F9EDDA] transition-colors duration-300 mr-4 text-sm sm:text-base">
             {t.btn_book}
           </span>
-          <div className="w-10 h-10 bg-white group-hover:bg-slate-900 rounded-full flex items-center justify-center transition-colors duration-300">
-            <ArrowUpRight className="w-5 h-5 text-slate-900 group-hover:text-white transition-transform duration-300 ease-in-out group-hover:rotate-45" />
+          <div className="w-10 h-10 bg-[#F9EDDA] rounded-full flex items-center justify-center transition-colors duration-300">
+            <ArrowUpRight className="w-5 h-5 text-[#8E354A] transition-transform duration-300 ease-in-out group-hover:rotate-45" />
           </div>
         </a>
       </div>
+
+      {/* Recenzije — donji desni ugao, skrivene na mobilnom */}
+      <div className="hidden md:block absolute bottom-8 right-10 z-10 w-80 bg-white/10 backdrop-blur-md border border-[#F9EDDA]/20 p-5 rounded-2xl shadow-2xl">
+        <Swiper modules={[Autoplay]} autoplay={{ delay: 5000, disableOnInteraction: false }} loop={true} allowTouchMove={false} className="w-full">
+          {testimonials.map((t_item, index) => (
+            <SwiperSlide key={index}>
+              <div className="flex flex-col items-center text-center gap-3">
+                <div className="flex gap-1 justify-center">
+                  {[...Array(5)].map((_, i) => (
+                    <svg key={i} className="w-4 h-4 text-yellow-400 fill-yellow-400 drop-shadow-md" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+                </div>
+                <p className="text-[#F9EDDA] text-sm font-light italic leading-relaxed">
+                  "{t_item.text}"
+                </p>
+                <p className="text-[#F9EDDA]/70 text-xs font-medium uppercase tracking-wider">
+                   {t_item.author}
+                </p>
+              </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
+
     </header>
   );
 };
-
 
 // ==========================================
 // 3. SMEŠTAJ
@@ -380,7 +381,7 @@ const Guide = ({ lang }) => {
   const places = getPlaces();
 
   return (
-    <section className="bg-slate-50 py-24 px-6 relative">
+    <section className="bg-white  py-24 px-6 relative">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mb-4">{t.guide_title}</h2>
@@ -388,7 +389,7 @@ const Guide = ({ lang }) => {
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {places.map((place, index) => (
-            <div key={index} onClick={() => setSelectedPlace(place)} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group flex flex-col h-full cursor-pointer">
+            <div key={index} onClick={() => setSelectedPlace(place)} className="bg-white  rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 group flex flex-col h-full cursor-pointer">
               <div className="h-56 w-full relative overflow-hidden bg-slate-200">
                 <div className="absolute top-4 left-4 z-10"><span className="text-xs font-bold text-white bg-slate-900/70 backdrop-blur px-3 py-1.5 rounded-full uppercase tracking-wider">{place.tag}</span></div>
                 {/* ✅ loading="lazy", width, height dodati */}
@@ -413,7 +414,7 @@ const Guide = ({ lang }) => {
 
       {selectedPlace && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-slate-900/70 backdrop-blur-sm animate-fade-in">
-          <div className="bg-white w-full max-w-3xl rounded-3xl overflow-hidden shadow-2xl relative flex flex-col max-h-[90vh]">
+          <div className="bg-white  w-full max-w-3xl rounded-3xl overflow-hidden shadow-2xl relative flex flex-col max-h-[90vh]">
             {/* ✅ aria-label dodat na close button */}
             <button
               onClick={() => setSelectedPlace(null)}
@@ -550,14 +551,14 @@ const ContactForm = ({ lang }) => {
   };
 
   return (
-    <section className="bg-slate-50 py-24 px-6 relative" id="rezervacija">
+    <section className="#F2E8CF py-24 px-6 relative" id="rezervacija">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
           <span className="bg-blue-100 text-blue-800 text-xs font-bold px-4 py-1.5 rounded-full mb-4 inline-block uppercase tracking-wider">{t.form_badge}</span>
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mb-4">{t.form_title}</h2>
           <p className="text-slate-500 text-lg">{t.form_desc}</p>
         </div>
-        <div className="bg-white p-8 md:p-12 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.06)] border border-slate-100 min-h-[400px] flex flex-col justify-center">
+        <div className="bg-white  p-8 md:p-12 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.06)] border border-slate-100 min-h-[400px] flex flex-col justify-center">
           {status === "success" ? (
             <div className="text-center animate-fade-in flex flex-col items-center py-10">
               <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6"><svg className="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path></svg></div>
@@ -759,7 +760,7 @@ export default function App() {
   const [lang, setLang] = useState('sr');
 
   return (
-    <div className="font-sans text-slate-800 bg-white selection:bg-blue-200 selection:text-blue-900 scroll-smooth">
+    <div className="font-sans text-slate-800 bg- #F2E8CF selection:bg-blue-200 selection:text-blue-900 scroll-smooth">
       <Navbar lang={lang} setLang={setLang} />
       <Hero lang={lang} />
       <Accommodation lang={lang} />

@@ -2,9 +2,9 @@
 
 @theme {
   /* Ovo postavlja Inter kao glavni font za tekstove */
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Raleway', ui-sans-serif, system-ui, sans-serif;
   /* Ovo kreira novu klasu za naš luksuzni naslovni font */
-  --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+  --font-serif: 'Cormorant Garamond', ui-serif, Georgia, serif;
 }
 
 /* Naša unikatna Bounce In animacija */
@@ -36,4 +36,23 @@
 
 .animate-fade-in {
   animation: fade-in 0.3s ease-in-out;
+}
+
+body, #root, section, header, footer, div {
+  --tw-bg-opacity: 1;
+}
+
+body {
+  background-color: #fafaf8 !important;
+}
+
+.bg-white {
+  background-color: #fafaf8 !important;
+}
+
+.bg-slate-50 {
+  background-color: #f0ece4 !important;
+}
+#root {
+  background-color: #F2E8CF;
 }
